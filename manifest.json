@@ -1,0 +1,22 @@
+{
+  "name": "与夏林清对话",
+  "short_name": "夏林清",
+  "description": "基于BAT-S动态人格模型，与行动研究者夏林清进行虚拟对话",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f0ea",
+  "theme_color": "#6b3a2a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
